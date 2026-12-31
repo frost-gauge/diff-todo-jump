@@ -1,0 +1,1 @@
+Parses git diff output from stdin for rotated log and TODO markers, prints plain text jump lines for quickfix lists, and exits non-zero when matches exist.
